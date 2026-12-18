@@ -1,0 +1,7 @@
+.vh-backups/
+build/
+dist/
+__pycache__/
+*.spec
+*.pyc
+
